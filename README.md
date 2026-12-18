@@ -1,4 +1,4 @@
-# Desensitized Version
+﻿# Environmental Stress — Desensitized Version
 
 Public, **desensitized** release of the computational code for a modelling
 study on plant stress-response kinetics.
